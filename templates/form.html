@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Patient Form</h2>
+<form method="POST">{{ form.hidden_tag() }}
+{{ form.name.label }} {{ form.name() }}<br>
+{{ form.age.label }} {{ form.age() }}<br>
+{{ form.chronic_diseases.label }} {{ form.chronic_diseases() }}<br>
+{{ form.issues.label }} {{ form.issues() }}<br>
+{{ form.height.label }} {{ form.height() }}<br>
+{{ form.weight.label }} {{ form.weight() }}<br>
+{{ form.submit() }}
+</form>
+{% endblock %}
